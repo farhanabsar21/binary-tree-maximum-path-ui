@@ -1,11 +1,10 @@
-import React, { useState } from "react";
+import React from "react";
+import BinaryTreeAnimation from "./components/BinaryTreeAnimation";
 
 function App() {
   return (
     <div className="App">
-      <div className="h-screen w-full flex items-center justify-center">
-        <h1>React + TypeScript + Tailwind + Vitest</h1>
-      </div>
+      <BinaryTreeAnimation />
     </div>
   );
 }

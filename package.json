@@ -4,8 +4,10 @@
   "type": "module",
   "private": true,
   "dependencies": {
+    "framer-motion": "^12.23.12",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.6.0",
     "typescript": "^5.3.0"
   },
   "devDependencies": {
